@@ -33,20 +33,12 @@ Data flows Bronze to Silver (type casting, trimming, null handling, dimension me
 - **Cortex Search:** `GLASSDOOR_REVIEW_SEARCH` provides semantic search over Bronze review text.
 - **Cortex Analyst:** the `GLASSDOOR_ANALYST` semantic view sits on the Silver layer for natural-language questions.
 
-These features require Cortex access on your Snowflake account and may be limited on trial accounts.
+These features require Cortex access on your Snowflake account.
 
 ## Dashboard
 
 A Streamlit app reads the Gold tables and shows three reports: company performance, satisfaction drivers, and monthly sentiment trends.
 
-## Getting started
-
-1. Create a Snowflake account and open Snowsight.
-2. Download the Glassdoor reviews dataset from Kaggle. The data is not included in this repo.
-3. Import `Project_Group_26.ipynb` as a Snowflake Notebook.
-4. Update the usernames in the "Partner Access" cell.
-5. Upload the dataset CSV to `DB_PROJECT_GROUP_26.BRONZE.MY_STAGE`.
-6. Run the notebook cells in order.
 
 ## Tech stack
 
